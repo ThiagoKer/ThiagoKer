@@ -8,11 +8,8 @@
 
 Que bom ter você por aqui! Sou o Thiago, Consultor ABAP Júnior na **Seidor** e estudante de **Sistemas de Informação** na **UFOP**. No dia a dia, trabalho com o ecossistema SAP. Fora dele, gosto de explorar outras linguagens e aprender algo novo sempre que posso.
 
-Por aqui você vai encontrar meus projetos, estudos e experimentos. Fique à vontade para explorar, deixar uma ⭐ no que achar interessante ou puxar conversa. Toda troca é bem-vinda! 🚀
-
-- 💼 Consultor ABAP Jr. @ Seidor
-- 🎓 Sistemas de Informação @ UFOP
-- 🌱 Sempre aprendendo algo novo
+- 💼 Consultor ABAP Jr. @Seidor
+- 🎓 Sistemas de Informação @UFOP
 
 ## 💻 Linguagens
 
